@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <Response> 
+    <Connect> 
+      <Stream url="wss://api.aws.us-east-1.cerebrium.ai/v4/p-bf410b54/twillio/ws"></Stream> 
+    </Connect> 
+    <Pause length="40"/>
+  </Response>
